@@ -1,0 +1,2 @@
+방금 생성된 슬라이드 배너 4장을 마우스 오른쪽 클릭으로 저장하여
+이 폴더 안에 slide1.png, slide2.png, slide3.png, slide4.png 이름으로 넣어주세요!
